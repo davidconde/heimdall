@@ -9,7 +9,7 @@ import (
 
 var rootCmd = &cobra.Command{
 	Use:           "csv2parquet",
-	Short:         "Convert market-data CSVs to Parquet",
+	Short:         "Utility application to do parquet operations.",
 	SilenceUsage:  true,
 	SilenceErrors: true,
 }
