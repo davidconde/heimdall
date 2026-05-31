@@ -9,7 +9,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/dcm/heimdall/csv2parquet/internal/convert"
+	"github.com/dcm/heimdall/parquet-proc/internal/convert"
 )
 
 var (

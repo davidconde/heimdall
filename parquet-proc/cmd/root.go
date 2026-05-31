@@ -8,7 +8,7 @@ import (
 )
 
 var rootCmd = &cobra.Command{
-	Use:           "csv2parquet",
+	Use:           "parquet-proc",
 	Short:         "Utility application to do parquet operations.",
 	SilenceUsage:  true,
 	SilenceErrors: true,

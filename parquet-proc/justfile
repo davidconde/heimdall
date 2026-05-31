@@ -1,4 +1,4 @@
-bin := "bin/csv2parquet"
+bin := "bin/parquet-proc"
 
 default:
     @just --list
@@ -7,7 +7,7 @@ build:
     go build -o {{bin}} .
 
 build-windows:
-    GOOS=windows GOARCH=amd64 go build -o bin/csv2parquet.exe .
+    GOOS=windows GOARCH=amd64 go build -o bin/parquet-proc.exe .
 
 run *args: build
     ./{{bin}} {{args}}

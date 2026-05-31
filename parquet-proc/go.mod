@@ -1,4 +1,4 @@
-module github.com/dcm/heimdall/csv2parquet
+module github.com/dcm/heimdall/parquet-proc
 
 go 1.26.1
 
