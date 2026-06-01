@@ -1,0 +1,31 @@
+bin := "bin/feature-calc"
+
+default:
+    @just --list
+
+build:
+    go build -o {{bin}} .
+
+build-windows:
+    GOOS=windows GOARCH=amd64 go build -o bin/feature-calc.exe .
+
+run *args: build
+    ./{{bin}} {{args}}
+
+test:
+    go test ./...
+
+tidy:
+    go mod tidy
+
+fmt:
+    go fmt ./...
+
+vet:
+    go vet ./...
+
+install:
+    go install .
+
+clean:
+    rm -rf bin
