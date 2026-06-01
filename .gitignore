@@ -258,3 +258,6 @@ $RECYCLE.BIN/
 
 # Build output
 bin/
+
+# Data files
+*.parquet
