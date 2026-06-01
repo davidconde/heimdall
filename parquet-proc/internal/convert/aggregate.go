@@ -20,9 +20,9 @@ var BucketDurations = map[string]time.Duration{
 }
 
 const (
-	readBatchSize     = 8192
-	defaultFlushWin   = 7 * 24 * time.Hour
-	progressInterval  = 1_000_000
+	readBatchSize    = 8192
+	defaultFlushWin  = 7 * 24 * time.Hour
+	progressInterval = 1_000_000
 )
 
 type AggregateOptions struct {
