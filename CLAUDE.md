@@ -7,6 +7,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 1. You must never commit without explicitly being told to do so.
 2. Where possible, ensure you can reuse entities. Do not make similar classes that have the same semantic meaning. 
 3. You must **always** ensure to keep track of decisions you make that alter the architecture. To do so, document it on the adrs folder for review. 
+4. For all projects in this monorepo, you must ensure good test covcerage at all times (that is > 80% coverage). Test logic, not frameworks being used. 
+5. When developing new features, follow red, green, refactor for your tests. Start with the test of what you want to achieve, make it green by implementing it and then go over the implementation to refactor it and ensure it's well done.
+6. You must **never** skip the refactor part of TDD.
 
 ## Repository layout
 
